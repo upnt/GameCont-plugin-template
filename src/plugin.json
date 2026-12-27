@@ -5,6 +5,6 @@
   "category": "store",
   "description": "Example Store のゲームを見つけます。",
   "author": "your-github-name",
-  "apiVersion": 1,
+  "apiVersion": 2,
   "assembly": "GameCont.Plugin.Example.dll"
 }
