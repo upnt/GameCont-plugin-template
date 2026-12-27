@@ -11,7 +11,7 @@
 
 ## 試す
 
-.NET 10 SDK が必要です。
+.NET 10 SDK が必要です。できたプラグインは、GameCont v0.3.0 以降で動きます。
 
 ```powershell
 dotnet build src -c Release -t:PackPlugin   # artifacts/ に zip を作る
