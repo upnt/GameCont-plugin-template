@@ -1,0 +1,10 @@
+{
+  "id": "example",
+  "name": "Example Store",
+  "version": "1.0.0",
+  "category": "store",
+  "description": "Example Store のゲームを見つけます。",
+  "author": "your-github-name",
+  "apiVersion": 1,
+  "assembly": "GameCont.Plugin.Example.dll"
+}
